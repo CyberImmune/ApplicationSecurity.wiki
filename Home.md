@@ -1,1 +1,1 @@
-Welcome to the ApplicationSecurity wiki!
+Welcome to the Application Security wiki!
