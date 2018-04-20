@@ -2,9 +2,9 @@
 
 Snyk : https://snyk.io/
 
-Sonatype 
+Sonatype Nexus life cycle : https://www.sonatype.com/nexus-lifecycle
 
 BlackDuck
 
-Nexus life cycle : https://www.sonatype.com/nexus-lifecycle
+
 
